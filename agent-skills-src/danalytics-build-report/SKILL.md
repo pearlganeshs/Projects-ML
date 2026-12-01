@@ -1,5 +1,5 @@
 ---
-name: build-report
+name: danalytics-build-report
 description: "Build polished analytical reports for executive, product, business, or technical audiences. Use when the task needs a durable answer-first narrative with evidence-backed findings, visuals or tables, caveats, and source context."
 ---
 

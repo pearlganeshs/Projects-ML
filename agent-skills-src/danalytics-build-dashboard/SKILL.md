@@ -1,5 +1,5 @@
 ---
-name: build-dashboard
+name: danalytics-build-dashboard
 description: "Build source-backed dashboards for monitoring performance, exploring drivers, or acting on product and business metrics. Use when the task needs a dashboard, scorecard, or monitoring view with clear metrics, filters, source definitions, and QA."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: create-data-context
+name: danalytics-create-data-context
 description: "Create, update, inspect, or repair Data Analytics semantic layers. Use when the user asks to save data context or create a semantic layer that future Data Analytics work can inspect and cite."
 ---
 

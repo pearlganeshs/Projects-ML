@@ -1,5 +1,5 @@
 ---
-name: kpi-reporting
+name: danalytics-kpi-reporting
 description: "Prepare KPI readouts, scorecards, WBR/MBR/QBR updates, and executive summaries from quantitative business or product metrics; use when the task is to report status, compare against targets, explain validated drivers, and state operating implications."
 ---
 # KPI Reporting

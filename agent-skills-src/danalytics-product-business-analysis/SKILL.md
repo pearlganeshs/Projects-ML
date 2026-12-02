@@ -1,5 +1,5 @@
 ---
-name: product-business-analysis
+name: danalytics-product-business-analysis
 description: "Analyze product or business data to support a decision or recommendation. Use when a decision depends on metric-backed evidence, such as choosing a direction, prioritizing an opportunity, evaluating a change, segmenting users, sizing tradeoffs, or deciding what to do next."
 ---
 

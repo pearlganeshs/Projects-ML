@@ -1,5 +1,5 @@
 ---
-name: index
+name: danalytics-index
 description: "Route Data Analytics plugin-level requests and broad analytics work to the right focused workflow. Use when Data Analytics is at-mentioned, or for analytics requests involving data, metrics, dashboards, reports, charts, notebooks, spreadsheets, KPIs, market sizing, or semantic layers."
 ---
 

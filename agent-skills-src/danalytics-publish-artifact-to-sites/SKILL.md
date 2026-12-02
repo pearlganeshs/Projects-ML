@@ -1,5 +1,5 @@
 ---
-name: publish-artifact-to-sites
+name: danalytics-publish-artifact-to-sites
 description: "Publish a validated Data Analytics report or dashboard artifact through Sites. Use automatically for durable artifacts in any positively identified Work Mode when the full Sites lifecycle is callable, or in ChatGPT Desktop outside Work Mode only after an explicit Sites request or acceptance of the optional post-handoff sharing offer."
 ---
 

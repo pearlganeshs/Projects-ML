@@ -1,5 +1,5 @@
 ---
-name: visualize-data
+name: danalytics-visualize-data
 description: "Design, build, revise, or QA quantitative charts and figures. Use when an analytical answer needs visual judgment, whether for an inline answer, report, dashboard, notebook, or artifact."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: design-kpis
+name: danalytics-design-kpis
 description: "Design KPI frameworks, metric definitions, targets, guardrails, and measurement plans for product or business decisions. Use when success metrics, drivers, guardrails, targets, or the measurement approach need to be defined or improved."
 ---
 

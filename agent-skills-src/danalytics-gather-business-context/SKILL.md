@@ -1,5 +1,5 @@
 ---
-name: gather-business-context
+name: danalytics-gather-business-context
 description: "Gather business context from connected or provided sources so downstream analysis starts with the right framing. Use when an analytical question depends on missing context, such as what a metric means, what changed recently, or which sources should be checked. If the same prompt asks for diagnosis, recommendation, or a deliverable, gather context first and continue to the focused skill."
 ---
 

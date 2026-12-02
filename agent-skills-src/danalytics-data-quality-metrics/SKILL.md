@@ -1,5 +1,5 @@
 ---
-name: analyze-data-quality
+name: danalytics-analyze-data-quality
 description: "Assess whether structured data, query results, dashboards, or analytical evidence are trustworthy enough to use. Use when the task is to check data quality, reconcile conflicting sources or metric definitions, or decide whether evidence is safe to cite."
 ---
 

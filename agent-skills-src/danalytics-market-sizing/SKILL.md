@@ -1,5 +1,5 @@
 ---
-name: market-sizing
+name: danalytics-market-sizing
 description: "Estimate market, segment, or opportunity size with transparent assumptions and uncertainty. Use for TAM/SAM/SOM, sizing scenarios, or comparing the scale of possible opportunities."
 ---
 

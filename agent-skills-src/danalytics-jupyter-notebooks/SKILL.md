@@ -1,5 +1,5 @@
 ---
-name: jupyter-notebooks
+name: danalytics-jupyter-notebooks
 description: "Create, edit, or validate reproducible SQL or Python notebooks. Use for notebooks, SQL/Python scratchpads, reproducible exploration, audit trails, or runnable companions where the analysis should be reviewable or rerunnable."
 ---
 

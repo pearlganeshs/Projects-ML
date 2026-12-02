@@ -1,5 +1,5 @@
 ---
-name: metric-diagnostics
+name: danalytics-metric-diagnostics
 description: "Diagnose why a metric changed or differs from expectation. Use when the task is to identify likely drivers of a metric movement, anomaly, gap, or discrepancy."
 ---
 
